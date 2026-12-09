@@ -1,4 +1,4 @@
-envoy-nginx/envoy-nginx-1.30.8.zip:
-  size: 2550423
-  object_id: fc7ce86f-b482-484d-75ef-bbc0c66a334d
-  sha: sha256:c1a92229a20033785619015e245135ef2dfe64c478b503c648f4733ed90ead7d
+envoy-nginx/envoy-nginx-1.31.11.zip:
+  size: 2567578
+  object_id: 54b1b113-2eb8-48fc-7c90-77b7c90549f8
+  sha: sha256:68935ac970ed28a55878a080b0ce61cc1ef455668d1755fdbdd86901783b920c
